@@ -1,11 +1,11 @@
 Docker
 ------
 
-* 创建数据库文件夹
+#### 创建数据库文件夹
 
         mkdir db
 
-* 创建配置文件
+#### 创建配置文件
 
         vim config.js
 
@@ -26,7 +26,7 @@ Docker
             }
         };
 
-* 运行
+#### 运行
 
         docker run -idt -p 6000:6000 -v $(pwd)/db:/data/db -v $(pwd)/config.js:/root/shadowsocks-manager/config.js --name ssmgr gyteng/ssmgr
         docker exec ssmgr /bin/sh /root/start.sh

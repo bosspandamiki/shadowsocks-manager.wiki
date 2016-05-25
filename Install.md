@@ -25,3 +25,8 @@ Docker
                 port: 6000
             }
         };
+
+* 运行
+
+        docker run -idt -p 6000:6000 -v $(pwd)/db:/data/db -v $(pwd)/config.js:/root/shadowsocks-manager/config.js --name ssmgr gyteng/ssmgr
+        docker exec ssmgr /bin/sh /root/start.sh

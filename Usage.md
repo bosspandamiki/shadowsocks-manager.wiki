@@ -9,6 +9,8 @@
 
 [[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/addserver2.png|width=360px]]
 
+### 帐号设置
+
 添加服务器后，既可给这个服务器配置多个独立的端口和密码
 
 [[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/account.png|width=360px]]

@@ -30,3 +30,14 @@ Docker
 
         docker run -idt -p 6004:6004 -v $(pwd)/db:/data/db -v $(pwd)/config.js:/root/shadowsocks-manager/config.js --name ssmgr gyteng/ssmgr
         docker exec ssmgr /bin/sh /root/start.sh
+
+#### 使用
+
+打开浏览器输入
+
+        http://yourvpsipaddress:6004/
+
+即可开始使用了
+
+[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/homePage.png|alt=homePage]]
+

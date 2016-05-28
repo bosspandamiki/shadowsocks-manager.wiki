@@ -39,5 +39,5 @@ Docker
 
 即可开始使用了
 
-[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/homePage.png|alt=homePage]]
+[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/home.png|alt=home]]
 

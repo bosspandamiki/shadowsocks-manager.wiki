@@ -22,11 +22,11 @@ Docker
                 password: '123456'
             },
             express: {
-                port: 6000
+                port: 6004
             }
         };
 
 #### 运行
 
-        docker run -idt -p 6000:6000 -v $(pwd)/db:/data/db -v $(pwd)/config.js:/root/shadowsocks-manager/config.js --name ssmgr gyteng/ssmgr
+        docker run -idt -p 6004:6004 -v $(pwd)/db:/data/db -v $(pwd)/config.js:/root/shadowsocks-manager/config.js --name ssmgr gyteng/ssmgr
         docker exec ssmgr /bin/sh /root/start.sh

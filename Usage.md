@@ -13,3 +13,7 @@
 
 [[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/account.png|width=360px]]
 
+可以给这个端口配置流量限制和过期时间
+
+[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/editaccount.png|width=360px]]
+

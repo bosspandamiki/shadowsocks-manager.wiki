@@ -5,8 +5,8 @@
 
 支付宝：
 
-[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/alipay.jpg]]
+[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/alipay.jpg|width=480px]]
 
 微信：
 
-[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/wechat.png]]
+[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/wechat.png|width=480px]]

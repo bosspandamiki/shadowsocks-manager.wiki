@@ -21,6 +21,12 @@ Docker
                 email: 'youremail@gmail.com',
                 password: '123456'
             },
+            mail: {
+                address: 'youremailaddress@gmail.com',
+                password: 'yourpassword',
+                smtp: 'smtp.gmail.com',
+                webaddress: 'http://yourwebsiteaddress.com:6003'
+            },
             express: {
                 port: 6004
             }
@@ -35,7 +41,7 @@ Docker
 
 打开浏览器输入
 
-        http://yourvpsipaddress:6004/
+        http://yourvpswebsiteaddress:6004/
 
 即可开始使用了
 

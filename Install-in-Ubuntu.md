@@ -10,7 +10,7 @@
 
 下载项目：
 
-        git clone git@github.com:gyteng/shadowsocks-manager.git
+        git clone https://github.com/gyteng/shadowsocks-manager.git
 
 安装依赖库：
 

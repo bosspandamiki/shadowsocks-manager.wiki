@@ -9,11 +9,15 @@ Docker
 
         vim config.js
 
+#### 创建日志文件夹
+
+        mkdir logs
+
 配置文件内容请[参考这里](https://github.com/gyteng/shadowsocks-manager/blob/master/config.js.sample)
 
 #### 运行
 
-        docker run -idt -p 6004:6004 -v $(pwd)/db:/data/db -v $(pwd)/config.js:/root/shadowsocks-manager/config.js --name ssmgr gyteng/ssmgr
+        docker run -idt -p 6004:6004 -v $(pwd)/db:/data/db -v $(pwd)/logs:/root/shadowsocks-manager/logs -v $(pwd)/config.js:/root/shadowsocks-manager/config.js --name ssmgr gyteng/ssmgr
         docker exec ssmgr /bin/sh /root/start.sh
 
 #### 使用

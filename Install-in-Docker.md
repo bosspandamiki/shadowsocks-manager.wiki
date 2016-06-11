@@ -9,28 +9,7 @@ Docker
 
         vim config.js
 
-内容如下：
-
-        exports.conf = {
-            db: {
-                host: '127.0.0.1',
-                port: '27017',
-                name: 'Shadowsocks-Manager'
-            },
-            admin: {
-                email: 'youremail@gmail.com',
-                password: '123456'
-            },
-            mail: {
-                address: 'youremailaddress@gmail.com',
-                password: 'yourpassword',
-                smtp: 'smtp.gmail.com',
-                webaddress: 'http://yourwebsiteaddress.com:6003'
-            },
-            express: {
-                port: 6004
-            }
-        };
+配置文件内容请[参考这里](https://github.com/gyteng/shadowsocks-manager/blob/master/config.js.sample)
 
 #### 运行
 

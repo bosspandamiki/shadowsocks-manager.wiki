@@ -28,5 +28,3 @@ Docker
 
 即可开始使用了
 
-[[https://github.com/gyteng/shadowsocks-manager/blob/master/wiki/img/home.png|width=360px]]
-

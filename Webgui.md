@@ -106,4 +106,8 @@
 
     ![addServer](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/addServer.png)
 
+8. 添加服务器以后，在“账号”菜单里可以添加 shadowsocks 账号了，添加之后3个服务器都会自动生效：
+
+    ![addAccount](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/addAccount.png)
+
 # 配置文件参数解释

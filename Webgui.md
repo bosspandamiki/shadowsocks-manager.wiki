@@ -102,7 +102,7 @@
 
     ![signup](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/signup.png)
 
-7. 管理员登录后，在“服务器”菜单里已经有一个名为 default 的服务器，就是刚刚配置的 1.1.1.1 这个ip的，下面要把另外两个服务器也添上去：
+7. 管理员登录后，在“服务器”菜单里已经有一个名为 default 的服务器，就是刚刚配置的 1.1.1.1 这个ip的，下面要把另外两个服务器也添上去，端口和密码要跟第二步配置文件里的 manager 一项保持相同：
 
     ![addServer](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/addServer.png)
 

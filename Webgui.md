@@ -100,7 +100,10 @@
 
 6. 如果上面的配置一切正常的话，打开`http://yourwebsite.com`就可以看到注册界面了，注册一个帐号，首个注册的帐号即为管理员
 
-    [!signup](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/signup.png)
+    ![signup](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/signup.png)
 
+7. 管理员登录后，在“服务器”菜单里已经有一个名为 default 的服务器，就是刚刚配置的 1.1.1.1 这个ip的，下面要把另外两个服务器也添上去：
+
+    ![addServer](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/addServer.png)
 
 # 配置文件参数解释

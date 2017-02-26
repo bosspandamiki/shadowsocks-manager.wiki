@@ -91,3 +91,9 @@
 
     db: 'webgui.sqlite'
     ```
+
+5. 然后再启动一个`ssmgr`，就可以运行webgui了：
+
+    `ssmgr -c webgui.yml`
+
+# 配置文件参数解释

@@ -14,15 +14,17 @@
 
 假设有3台 VPS，ip地址分别为：
 
+```
 1.1.1.1  
 2.2.2.2  
 3.3.3.3
+```
 
 1. 在每台机上启动`shadowsocks`，需要指定 manager address：
 
     `ss-manager -m aes-256-cfb -u --manager-address 127.0.0.1:4000`
 
-2. 在`~/.ssmgr`路径下新建配置文件`ss.yml`，内容如下：
+2. 在每台机的`~/.ssmgr`路径下新建配置文件`ss.yml`，内容如下：
 
     ```
     type: s
@@ -35,6 +37,57 @@
     db: 'ss.sqlite'
     ```
 
-3. 启动`ssmgr`：
+3. 在每台机的启动`ssmgr`：
+
     `ssmgr -c ss.yml`
 
+4. 然后是使用 webgui 这个 plugin，这部分可以在3台机的其中一台运行，也可以运行在其他位置，本文假设运行在`1.1.1.1`这台机上，首先在路径`~/.ssmgr`下添加配置文件`webgui.yml`：
+
+    ```
+    type: m
+    empty: false
+
+    manager:
+      address: 1.1.1.1:4001
+      password: '123456'
+
+    plugins:
+      flowSaver:
+        use: true
+      user:
+        use: true
+      account:
+        use: true
+        pay:
+          hour:
+            price: 0.03
+            flow: 500000000
+          day:
+            price: 0.5
+            flow: 7000000000
+          week:
+            price: 3
+            flow: 50000000000
+          month:
+            price: 10
+            flow: 200000000000
+      email:
+        use: true
+        username: 'username'
+        password: 'password'
+        host: 'smtp.your-email.com'
+      webgui:
+        use: true
+        host: '0.0.0.0'
+        port: '80'
+        site: 'http://yourwebsite.com'
+      alipay:
+        use: true
+        appid: 2015012108272442
+        notifyUrl: ''
+        merchantPrivateKey: 'xxxxxxxxxxxx'
+        alipayPublicKey: 'xxxxxxxxxxx'
+        gatewayUrl: 'https://openapi.alipay.com/gateway.do'
+
+    db: 'webgui.sqlite'
+    ```

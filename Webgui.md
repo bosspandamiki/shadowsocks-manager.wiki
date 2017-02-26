@@ -31,6 +31,7 @@
     empty: false
     shadowsocks:
       address: 127.0.0.1:4000
+      # 这里的地址和端口需要跟上一步的 --manager-address 参数保持一致
     manager:
       address: 0.0.0.0:4001
       password: '123456'
@@ -50,7 +51,7 @@
     manager:
       address: 1.1.1.1:4001
       password: '123456'
-
+      # 这部分的端口和密码需要跟上一步 manager 参数里的保持一致
     plugins:
       flowSaver:
         use: true
@@ -76,6 +77,7 @@
         username: 'username'
         password: 'password'
         host: 'smtp.your-email.com'
+        # 这部分的邮箱和密码是用于发送注册验证邮件，重置密码邮件使用的
       webgui:
         use: true
         host: '0.0.0.0'
@@ -95,5 +97,10 @@
 5. 然后再启动一个`ssmgr`，就可以运行webgui了：
 
     `ssmgr -c webgui.yml`
+
+6. 如果上面的配置一切正常的话，打开`http://yourwebsite.com`就可以看到注册界面了，注册一个帐号，首个注册的帐号即为管理员
+
+    [!signup](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/signup.png)
+
 
 # 配置文件参数解释

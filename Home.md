@@ -1,1 +1,1 @@
-Coming soon.
+[webgui](https://github.com/shadowsocks/shadowsocks-manager/wiki/Webgui)

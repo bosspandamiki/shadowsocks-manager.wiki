@@ -110,4 +110,42 @@
 
     ![addAccount](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/addAccount.png)
 
+# 配合nginx使用
+
+如果80端口还有别的网站占用，或者需要采用 https 的方式访问（强烈推荐），需要先配置nginx服务器：
+
+1. 把配置文件的 webgui 部分更改为：
+
+   ```
+   webgui:
+     use: true
+     host: '127.0.0.1'
+     port: '8080'
+     site: 'http://yourwebsite.com'
+   ```
+
+2. 添加 nginx 的配置文件：
+
+  ```
+  server {
+    listen         80;
+    server_name    yourwebsite.com;
+    rewrite        ^   https://$server_name$request_uri? permanent;
+  }
+  server {  
+    listen                 443 ssl http2;
+    server_name            yourwebsite.com;
+    ssl                    on;
+    ssl_certificate        /xxx/chained.pem;
+    ssl_certificate_key    /xxx/domain.key;
+    location / {
+        proxy_set_header   X-Real-IP $remote_addr;
+        proxy_set_header   Host      $http_host;
+        proxy_pass         http://127.0.0.1:8080;
+    }
+  }
+  ```
+
+  关于 https 证书，可以到[Let's Encrypt](https://letsencrypt.org/)等网站申请，当采用谷歌或火狐浏览器以 https 的方式访问站点的时候，可以使用 service worker 的功能，加快浏览速度，而且支持离线浏览部分内容。
+
 # 配置文件参数解释

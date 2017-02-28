@@ -1,1 +1,1 @@
-[webgui](https://github.com/shadowsocks/shadowsocks-manager/wiki/Webgui)
+[WebGUI](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI)

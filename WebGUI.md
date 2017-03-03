@@ -72,6 +72,12 @@
           month:
             price: 10
             flow: 200000000000
+          season:
+            price: 30
+            flow: 200000000000
+          year:
+            price: 120
+            flow: 200000000000
       email:
         use: true
         username: 'username'
@@ -150,4 +156,5 @@
 
 关于 https 证书，可以到[Let's Encrypt](https://letsencrypt.org/)等网站申请，当采用谷歌或火狐浏览器以 https 的方式访问站点的时候，可以使用 service worker 的功能，加快浏览速度，而且支持离线浏览部分内容。
 
+# HTTPS
 # 配置文件参数解释

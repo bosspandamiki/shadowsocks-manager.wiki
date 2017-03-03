@@ -83,6 +83,8 @@
         host: '0.0.0.0'
         port: '80'
         site: 'http://yourwebsite.com'
+        gcmSenderId: '456102641793'
+        gcmAPIKey: 'AAAAGzzdqrE:XXXXXXXXXXXXXX'
       alipay:
         use: true
         appid: 2015012108272442

@@ -157,4 +157,8 @@
 关于 https 证书，可以到[Let's Encrypt](https://letsencrypt.org/)等网站申请，当采用谷歌或火狐浏览器以 https 的方式访问站点的时候，可以使用 service worker 的功能，加快浏览速度，而且支持离线浏览部分内容。
 
 # HTTPS
+# 支付宝
+
+使用支付宝插件，首先需要申请当面付接口，可以参见[这个帖子](https://www.v2ex.com/t/326701)里的方法。
+
 # 配置文件参数解释

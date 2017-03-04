@@ -156,6 +156,18 @@
 
 关于 https 证书，可以到[Let's Encrypt](https://letsencrypt.org/)等网站申请，当采用谷歌或火狐浏览器以 https 的方式访问站点的时候，可以使用 service worker 的功能，加快浏览速度，而且支持离线浏览部分内容。
 
+# 使用MySQL
+
+如果想要用 MySQL 替代 SQLite，把配置文件的`db`部分改为：
+
+  ```
+  db:
+    host: '127.0.0.1'
+    user: 'abc'
+    password: 'xxxxx'
+    database: 'ooooo'
+  ```
+
 # HTTPS
 # 支付宝
 

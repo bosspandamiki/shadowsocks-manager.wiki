@@ -169,8 +169,14 @@
   ```
 
 # HTTPS
+
+
+
 # 支付宝
 
-使用支付宝插件，首先需要申请当面付接口，可以参见[这个帖子](https://www.v2ex.com/t/326701)里的方法。
+使用支付宝插件，首先需要申请当面付接口，可以参见[这个帖子](https://www.v2ex.com/t/326701)里的方法开通支付宝商家收款码。
+在完成个人免费开通支付宝商家收款码之后，进入“[商家中心](https://b.alipay.com/)”进行签约管理。然后在蚂蚁金服开放平台中的“PID和公钥管理”的开放平台密钥对你生成的应用进行密钥设置。其中的主要步骤如下：
 
-# 配置文件参数解释
+1. 设置 RSA(SHA1) 密钥，按官网提示完成密钥上传
+
+2. 将步骤1中生成的 `rsa_public_key.pem` 文件中的 `public key` 填到 alipayPublicKey 项，将 `rsa_private_key.pem` 中的 `private key` 填到 merchantPrivateKey 项即可

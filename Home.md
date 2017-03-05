@@ -2,7 +2,7 @@
 
 ## Plugins:
 
-1. [WebGUI](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI)
+* [WebGUI](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI)
 
 ## 其他
 

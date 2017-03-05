@@ -6,4 +6,4 @@
 
 ## 其他
 
-* [开发计划](https://github.com/shadowsocks/shadowsocks-manager/wiki/计划)
+* [开发计划](https://github.com/shadowsocks/shadowsocks-manager/wiki/开发计划)

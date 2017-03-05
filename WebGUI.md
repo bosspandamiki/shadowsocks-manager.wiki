@@ -168,6 +168,13 @@
     database: 'ooooo'
   ```
 
+# WebApp
+
+在 Android 系统下用 Chrome 打开，或者 iOS 系统下用 Safari 打开，都可以添加到主屏幕，这样可以全屏浏览，隐藏地址栏：
+
+![homeScreenChrome](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/homeScreenChrome.jpg)  
+![homeScreenSafari](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/homeScreenSafari.jpg)  
+
 # HTTPS
 
 

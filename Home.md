@@ -1,1 +1,7 @@
-[WebGUI](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI)
+# 简介
+
+# Plugins:
+
+1. [WebGUI](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI)
+
+# [开发计划](https://github.com/shadowsocks/shadowsocks-manager/wiki/计划)

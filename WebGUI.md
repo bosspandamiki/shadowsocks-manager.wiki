@@ -188,4 +188,4 @@
 
 2. 将步骤1中生成的 `rsa_private_key.pem` 中的 `private key` 填到 merchantPrivateKey 项
 
-3. 商户后台的“查看支付宝公钥”内容 
+3. 将商户后台的“查看支付宝公钥”内容填到 alipayPublicKey 项

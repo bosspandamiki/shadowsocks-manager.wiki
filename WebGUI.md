@@ -186,4 +186,6 @@
 
 1. 设置 RSA(SHA1) 密钥，按官网提示完成密钥上传
 
-2. 将步骤1中生成的 `rsa_public_key.pem` 文件中的 `public key` 填到 alipayPublicKey 项，将 `rsa_private_key.pem` 中的 `private key` 填到 merchantPrivateKey 项即可
+2. 将步骤1中生成的 `rsa_private_key.pem` 中的 `private key` 填到 merchantPrivateKey 项
+
+3. 商户后台的“查看支付宝公钥”内容 

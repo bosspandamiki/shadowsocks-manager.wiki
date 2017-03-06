@@ -118,6 +118,16 @@
 
     ![addAccount](https://github.com/shadowsocks/shadowsocks-manager/blob/master/wikiImage/addAccount.png)
 
+# 后台运行
+
+如果需要让`ssmgr`后台运行，可以使用`pm2`，首先安装 pm2：
+
+    `npm i -g pm2`
+
+使用 pm2 运行程序：
+
+    `pm2 --name "yourname" -f start ssmgr -x -- -c ss.yml`
+
 # 配合nginx使用
 
 如果80端口还有别的网站占用，或者需要采用 https 的方式访问（强烈推荐），需要先配置nginx服务器：

@@ -128,6 +128,8 @@
 
     `pm2 --name "yourname" -f start ssmgr -x -- -c ss.yml`
 
+当然也可以用 `screen` 或 `tmux` 之类的工具。
+
 # 配合nginx使用
 
 如果80端口还有别的网站占用，或者需要采用 https 的方式访问（强烈推荐），需要先配置nginx服务器：

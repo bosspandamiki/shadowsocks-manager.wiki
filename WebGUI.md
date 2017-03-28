@@ -189,7 +189,10 @@
 
 # HTTPS
 
+某些特性必须在启用 https 后才能使用：
 
+* service worker
+* notification push
 
 # 支付宝
 

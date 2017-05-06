@@ -12,4 +12,4 @@
 
 ## Telegram
 
-* [交流群](https://t.me/joinchat/AAAAAAocQVv8fK_K6JDBgw)
+* [交流群](https://t.me/ssmgr)

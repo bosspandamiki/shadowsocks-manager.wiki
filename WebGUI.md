@@ -20,7 +20,7 @@
 3.3.3.3
 ```
 
-1. 在每台机上启动`shadowsocks`，需要指定 manager address：
+1. 在每台机上启动`shadowsocks`，需要指定 manager address，启动后会监听这个 udp 端口：
 
     `ss-manager -m aes-256-cfb -u --manager-address 127.0.0.1:4000`
 
@@ -31,9 +31,10 @@
     empty: false
     shadowsocks:
       address: 127.0.0.1:4000
-      # 这里的地址和端口需要跟上一步的 --manager-address 参数保持一致
+      # 这里的地址和端口需要跟上一步的 --manager-address 参数保持一致，连接上述 udp 端口
     manager:
       address: 0.0.0.0:4001
+      # 这个 address 参数会让程序监听一个 tcp 端口，用于接收 webgui 发送过来的控制命令
       password: '123456'
     db: 'ss.sqlite'
     ```
@@ -51,7 +52,7 @@
     manager:
       address: 1.1.1.1:4001
       password: '123456'
-      # 这部分的端口和密码需要跟上一步 manager 参数里的保持一致
+      # 这部分的端口和密码需要跟上一步 manager 参数里的保持一致，以连接 type s 部分监听的 tcp 端口
     plugins:
       flowSaver:
         use: true
@@ -83,7 +84,7 @@
         username: 'username'
         password: 'password'
         host: 'smtp.your-email.com'
-        # 这部分的邮箱和密码是用于发送注册验证邮件，重置密码邮件使用的
+        # 这部分的邮箱和密码是用于发送注册验证邮件，重置密码邮件
       webgui:
         use: true
         host: '0.0.0.0'
@@ -94,7 +95,7 @@
       alipay:
         use: true
         appid: 2015012108272442
-        notifyUrl: ''
+        notifyUrl: 'http://yourwebsite.com/api/user/alipay/callback'
         merchantPrivateKey: 'xxxxxxxxxxxx'
         alipayPublicKey: 'xxxxxxxxxxx'
         gatewayUrl: 'https://openapi.alipay.com/gateway.do'

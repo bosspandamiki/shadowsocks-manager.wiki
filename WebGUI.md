@@ -60,25 +60,6 @@
         use: true
       account:
         use: true
-        pay:
-          hour:
-            price: 0.03
-            flow: 500000000
-          day:
-            price: 0.5
-            flow: 7000000000
-          week:
-            price: 3
-            flow: 50000000000
-          month:
-            price: 10
-            flow: 200000000000
-          season:
-            price: 30
-            flow: 200000000000
-          year:
-            price: 120
-            flow: 200000000000
       email:
         use: true
         username: 'username'
@@ -93,12 +74,19 @@
         gcmSenderId: '456102641793'
         gcmAPIKey: 'AAAAGzzdqrE:XXXXXXXXXXXXXX'
       alipay:
+        # 如果不使用支付宝，这段可以去掉
         use: true
         appid: 2015012108272442
         notifyUrl: 'http://yourwebsite.com/api/user/alipay/callback'
         merchantPrivateKey: 'xxxxxxxxxxxx'
         alipayPublicKey: 'xxxxxxxxxxx'
         gatewayUrl: 'https://openapi.alipay.com/gateway.do'
+      paypal:
+        # 如果不使用paypal，这段可以去掉
+        use: true
+        mode: 'live' # sandbox or live
+        client_id: 'At9xcGd1t5L6OrICKNnp2g9'
+        client_secret: 'EP40s6pQAZmqp_G_nrU9kKY4XaZph'
 
     db: 'webgui.sqlite'
     ```

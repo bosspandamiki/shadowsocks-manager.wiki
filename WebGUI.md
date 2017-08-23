@@ -71,7 +71,7 @@
         host: '0.0.0.0'
         port: '80'
         site: 'http://yourwebsite.com'
-        cdn: 'http://xxx.com' # 静态资源cdn地址，可省略
+        # cdn: 'http://xxx.com' # 静态资源cdn地址，可省略
         gcmSenderId: '456102641793'
         gcmAPIKey: 'AAAAGzzdqrE:XXXXXXXXXXXXXX'
       alipay:

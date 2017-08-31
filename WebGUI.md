@@ -169,6 +169,7 @@
     password: 'xxxxx'
     database: 'ooooo'
   ```
+注意，当使用5.7或更高版本的 MySQL 时，必须关闭`only_full_group_by`这个特性。
 
 # WebApp
 

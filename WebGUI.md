@@ -172,6 +172,18 @@
   ```
 注意，当使用5.7或更高版本的 MySQL 时，必须关闭`only_full_group_by`这个特性。
 
+# 使用Mailgun API
+
+将配置文件的 email 部分替换成下面的格式：
+
+  ```
+  email:
+    use: true
+    type: 'mailgun'
+    baseUrl: 'https://api.mailgun.net/v3/sandbox31d0f2c9c753a343f2e7c54da78ca89e.mailgun.org'
+    apiKey: 'key-f1e6a7558c7c5a37a33fdba53a87ea82'
+  ```
+
 # WebApp
 
 在 Android 系统下用 Chrome 打开，或者 iOS 系统下用 Safari 打开，都可以添加到主屏幕，这样可以全屏浏览，隐藏地址栏：

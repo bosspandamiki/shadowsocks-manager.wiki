@@ -62,6 +62,7 @@
         use: true
       email:
         use: true
+        type: 'smtp'
         username: 'username'
         password: 'password'
         host: 'smtp.your-email.com'

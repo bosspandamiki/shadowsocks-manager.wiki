@@ -60,6 +60,8 @@
         use: true
       account:
         use: true
+      macAccount:
+        use: true
       email:
         use: true
         type: 'smtp'

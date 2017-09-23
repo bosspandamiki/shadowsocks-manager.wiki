@@ -75,6 +75,7 @@
         port: '80'
         site: 'http://yourwebsite.com'
         # cdn: 'http://xxx.com' # 静态资源cdn地址，可省略
+        # icon: 'icon.png' # 自定义首页图标，默认路径在 ~/.ssmgr 可省略
         # googleAnalytics: 'UA-xxxxxxxx-x' # Google Analytics ID，可省略
         gcmSenderId: '456102641793'
         gcmAPIKey: 'AAAAGzzdqrE:XXXXXXXXXXXXXX'

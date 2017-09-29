@@ -6,10 +6,6 @@
 
 * [WebGUI](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI)
 
-## 其他
-
-* [开发计划](https://github.com/shadowsocks/shadowsocks-manager/wiki/开发计划)
-
 ## Telegram
 
 * [交流群](https://t.me/ssmgr)

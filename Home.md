@@ -5,6 +5,7 @@
 ## Plugins:
 
 * [WebGUI](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI)
+* [WebGUI进阶用法](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI进阶用法)
 
 ## Telegram
 

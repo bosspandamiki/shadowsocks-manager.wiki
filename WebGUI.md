@@ -28,7 +28,7 @@
 
     ```
     type: s
-    empty: false
+
     shadowsocks:
       address: 127.0.0.1:4000
       # 这里的地址和端口需要跟上一步的 --manager-address 参数保持一致，连接上述 udp 端口
@@ -47,7 +47,6 @@
 
     ```
     type: m
-    empty: false
 
     manager:
       address: 1.1.1.1:4001

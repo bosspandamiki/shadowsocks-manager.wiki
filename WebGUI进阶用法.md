@@ -1,6 +1,6 @@
 #### 自动运行 ss-manager
 
-在 s 端运行`ssmgr`时，只需加上一个`-r`的参数，便可省去运行`ss-manager`的步骤，默认为运行 libev 版，加密方式 aes-256-cfb：
+在 s 端运行`ssmgr`时，只需加上一个`-r`的参数，便可省去运行`ss-manager`的步骤，由`ssmgr`负责去运行，当然首先系统里需要以及安装了对应版本的 shadowsocks才行。默认为运行 libev 版，加密方式 aes-256-cfb：
 
 ```
 ssmgr -c xxx.yml -r
@@ -46,5 +46,16 @@ ssmgr -c xxx.yml -r python:aes-256-gcm
 #### 使用端口偏移功能
 
 #### 自定义首页图标
+
+在配置文件里加上 icon 便可指定首页图片，可使用绝对路径或者只填文件名（默认在`~/.ssmgr`里找），建议图片大小为 256 x 256
+
+```
+webgui:
+  use: true
+  host: '0.0.0.0'
+  port: '80'
+  site: 'http://yourwebsite.com'
+  icon: 'icon.png'
+```
 
 #### 转发 smtp 协议

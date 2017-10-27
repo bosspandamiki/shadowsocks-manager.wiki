@@ -16,7 +16,14 @@
 3. 运行
 
     ```
-    docker run --name ssmgr -idt --restart always -v /your/config/file:/root/.ssmgr --net=host gyteng/ssmgr ssmgr -r
+    docker run \
+        --name ssmgr \
+        -idt \
+        --restart always \
+        -v /your/config/file:/root/.ssmgr \
+        --net=host \
+        gyteng/ssmgr \
+        ssmgr -r libev:aes-256-cfb -c default.yml
     ```
 
 4. 现在即可在 Web 端添加节点了

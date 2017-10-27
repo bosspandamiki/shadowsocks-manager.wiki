@@ -1,3 +1,14 @@
+#### 自动运行 ss-manager
+
+在 s 端运行`ssmgr`时，只需加上一个`-r`的参数，便可省去运行`ss-manager`的步骤，默认为运行 libev 版，加密方式 aes-256-cfb：
+
+```
+ssmgr -c xxx.yml -r
+ssmgr -c xxx.yml -r libev
+ssmgr -c xxx.yml -r libev:aes-256-gcm
+ssmgr -c xxx.yml -r python:aes-256-gcm
+```
+
 #### 使用Docker快速部署 s 端
 
 1. 安装 Docker

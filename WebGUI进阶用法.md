@@ -59,4 +59,17 @@ webgui:
 ```
 
 #### 转发 smtp 协议
+
+对于一些不支持 smtp 协议的 VPS，可通过代理转发的方式转到一台支持的 VPS 上面去发邮件，加上一个`proxy`参数：
+
+```
+email:
+  use: true
+  type: 'smtp'
+  username: 'username'
+  password: 'password'
+  host: 'smtp.your-email.com'
+  proxy: 'socks://127.0.0.1:1234/'
+```
+
 #### 使用 CDN

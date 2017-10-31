@@ -56,7 +56,7 @@ webgui:
   use: true
   host: '0.0.0.0'
   port: '80'
-  site: 'http://yourwebsite.com'
+  site: 'https://yourwebsite.com'
   icon: 'icon.png'
 ```
 
@@ -75,3 +75,46 @@ email:
 ```
 
 #### 使用 CDN
+
+以 firebase 为例，先创建 `firebase.json`：
+
+```
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "hosting": {
+    "public": "cdn",
+    "headers": [
+      {
+        "source": "**/*.*",
+        "headers": [
+          {
+            "key": "Access-Control-Allow-Origin",
+            "value": "*"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+然后将对应的静态文件放入cdn文件夹：
+
+```
+--- firebase.json
+\-- cdn --- libs
+        \-- public --- views
+```
+
+然后 deploy 到 firebase 上，最后在配置文件加上 cdn 的相应路径即可：
+
+```
+webgui:
+  use: true
+  host: '0.0.0.0'
+  port: '80'
+  site: 'https://yourwebsite.com'
+  cdn: 'https://xxx.xxx.com'
+```

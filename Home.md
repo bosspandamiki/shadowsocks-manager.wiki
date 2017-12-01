@@ -2,7 +2,7 @@
 
 * [接口协议](https://github.com/shadowsocks/shadowsocks-manager/wiki/接口协议)
 
-## Plugins:
+## 教程:
 
 * [WebGUI](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI)
 * [WebGUI进阶用法](https://github.com/shadowsocks/shadowsocks-manager/wiki/WebGUI进阶用法)

@@ -118,3 +118,21 @@ webgui:
   site: 'https://yourwebsite.com'
   cdn: 'https://xxx.xxx.com'
 ```
+
+#### 使用 JSON 格式的配置文件
+
+如果不想使用 yaml 格式的配置文件，或者担心缩进出错，可采用 JSON 格式，首先配置文件要以`.json`结尾，s 端像这样：
+
+```
+{
+  "type": "s",
+    "shadowsocks": {
+      "address": "127.0.0.1:4000"
+    },
+  "manager": {
+    "address": "0.0.0.0:4001",
+    "password": "123456"
+    },
+  "db": "ss.sqlite"
+}
+```

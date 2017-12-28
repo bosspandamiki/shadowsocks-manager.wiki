@@ -78,6 +78,9 @@
         # googleAnalytics: 'UA-xxxxxxxx-x' # Google Analytics ID，可省略
         gcmSenderId: '456102641793'
         gcmAPIKey: 'AAAAGzzdqrE:XXXXXXXXXXXXXX'
+      webgui_telegram: // telegram 机器人的配置，可省略
+        use: true
+        token: '191374681:AAw6oaVPR4nnY7T4CtW78QX-Xy2Q5WD3wmZ'
       alipay:
         # 如果不使用支付宝，这段可以去掉
         use: true

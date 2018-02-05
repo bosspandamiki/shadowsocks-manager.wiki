@@ -6,6 +6,8 @@
 
 2. 安装`Node.js` 6.*
 
+建议采用[nodesource](https://github.com/nodesource/distributions)里边的方式安装
+
 3. 安装`ssmgr`
 
     `npm i -g shadowsocks-manager`

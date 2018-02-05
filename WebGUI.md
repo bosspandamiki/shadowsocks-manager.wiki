@@ -2,7 +2,7 @@
 
 # 安装
 
-1. 安装`shadowsocks`，强烈推荐使用 libev 版本
+1. 安装`shadowsocks-libev`
 
 2. 安装`Node.js` 6.*
 

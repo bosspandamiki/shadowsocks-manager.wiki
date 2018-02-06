@@ -217,4 +217,4 @@
 
 3. 将商户后台的“查看支付宝公钥”内容填到 alipayPublicKey 项
 
-另外，`merchantPrivateKey`和`alipayPublicKey`这两项也可以采用填写文件路径的方式读取到key
+如果使用支付宝提供的“RSA签名验签工具”生成应用密钥，请注意密钥格式选择PKCS1(非JAVA适用)。另外，`merchantPrivateKey`和`alipayPublicKey`这两项也可以采用_填写文件路径_的方式读取到key。
